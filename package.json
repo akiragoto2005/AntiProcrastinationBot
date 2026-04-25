@@ -1,0 +1,15 @@
+{
+  "name": "anti-procrastination-bot",
+  "version": "1.0.0",
+  "description": "Telegram Anti-Procrastination Bot with AI and Pomodoro",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.0"
+  },
+  "devDependencies": {
+    "vercel": "^34.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron",
+      "schedule": "* * * * *"
+    }
+  ],
+  "functions": {
+    "api/bot.js": {
+      "maxDuration": 10
+    },
+    "api/cron.js": {
+      "maxDuration": 30
+    }
+  }
+}
